@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "es2017",
+    "module": "esnext",
+    "moduleResolution": "node",
+    "jsx": "react-native",
+    "lib": ["esnext"],
+    "allowJs": false,
+    "noEmit": true,
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "baseUrl": ".",
+    "paths": {
+      "@ozellikler/*": ["src/ozellikler/*"],
+      "@ortak/*": ["src/ortak/*"],
+      "@navigasyon/*": ["src/navigasyon/*"],
+      "@store/*": ["src/store/*"],
+      "@servisler/*": ["src/servisler/*"]
+    }
+  }
+}
